@@ -6,4 +6,4 @@ Basic UML diagram depicting the website’s architecture and the interplay of Ty
 
 ![webhub-UML-V001](https://github.com/user-attachments/assets/282ffd0a-a546-4d77-a13f-695504715f41)
 
-###### UML Version-001
+_UML Version-001_
