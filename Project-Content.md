@@ -238,4 +238,137 @@ This is a work in progress research project, made as a team (a_team) of three cr
 
 
 
-# 
+# You Are Two
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/05/youaretwo-game-charledoucet-400x250.jpg)
+
+Multiplayer game production presented and made for the Ubisoft Game Lab Competition 2018.
+
+### A two player side scroller
+
+This project was presented and made for the Ubisoft Game Lab Competition 2018. The game is a coop game between two players, having mental health as a theme. The mandate required the game to be multiplayer via networks, to have an AI element and to be related to a social cause. The final product consists of three different levels, and the experience takes about 15 minutes to complete.
+
+This project was made by a team of eight students from Concordia and was, in the end, a management and social experiment rather than a technical one. The game production was completed in 10 weeks.
+
+My role resided on the design side of the game. I mostly worked on the conception and construction of the second level.
+
+#### Tech
+
+- Unity 3D (C#): 40%
+- Blender: 50%
+- Substance Painter: 10%
+
+#### Design Team
+
+- [Victor Ivanov](https://v-os.ca/home)
+- [Codrin Tablan Negrei](http://www.miha-co.ca/)
+
+
+
+
+# Typograzoo
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/Typograzoo-Screenshot-01-400x250.jpg)
+
+The park opens their gates. The living specimens presented here are only made of letters and symbols.
+
+### No animals, only letters and symbols
+
+Final experiment part of my typographic research in game engines. In this walking simulator, the player visits a zoo, observing the actions of numerous letters.
+
+The park is separated in four sections. There’s the vowels, the symbols, the consonants and the numbers. Each subject display, in a unique manner, a living representation of typography and what it illustrates. For instance, vowels are loud and intimidating compared to consonants who stick together to form new shapes.
+
+#### Tech
+
+- Unity 3D (C#): 55%
+- Blender: 45%
+
+#### About the Game
+
+- Release date: January 19, 2018
+- Platforms: Windows, Mac
+- Developer: Charles Doucet
+
+
+
+
+# Literal
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/literal-vignette-400x250.jpg)
+
+A little prototype, experimenting with typographic elements inside a physics-based environment.
+
+### Physics engine for words
+
+Literal is the second experiment from my research of typography within an interactive environment. In games, the interactive texts and words are often existing in the user interface (UI), a layer over the action of the game (menu, health bar, etc.).
+
+With Literal, I wanted to put those typographic elements directly inside the simulated environment. Responding to physics and surrounding modifications through the player’s interaction. The game is available to play here via the link below.
+
+#### Tech
+
+- Unity 3D (C#): 85%
+- Photoshop: 5%
+- Illustrator: 10%
+
+
+
+
+# Swan Lake
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/01/project-vignette-swanLake-400x250.jpg)
+
+Short animation illustrating a version of the classic story Swan Lake, interpreted by letters and words.
+
+### Presented by the Letter Company
+
+This experiment is part of my typographic research inside interactive environment. Using letters and words to express a narrative without being literal or explicit.
+
+In this version of Swan Lake, the story is told like the way a ballet does it, but using the geometrical form of letters to act like the dancers.
+
+#### Tech
+
+- Illustrator: 5%
+- After Effect: 75%
+- Premier Pro: 20%
+
+
+
+
+# The Fall
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/01/project-vignette-theFall-400x250.jpg)
+
+Game prototype made in Processing about a character sprite falling inside a computer bug and getting stuck in it.
+
+### A glitchy situation
+
+What happens when you play casually a simple platformer and your computer system runs into a fatal error? For you, it’s not the end of the world, but what about the characters living in that game?
+
+Entirely scripted in Processing, The Fall let the user incarnates a little game character who gets stuck into a computer bug and tries to reboot the system before it’s too late.
+
+#### Tech
+
+- Processing: 85%
+- Photoshop: 5%
+- Illustrator: 10%
+
+
+
+
+# Switcher
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/01/project-vignette-switcher-400x250.png)
+
+An interactive piece made in Processing where the user interact directly with a geometrical ballet.
+
+### An interactive geometrical ballet
+
+Switcher is an interactive experience where the user takes control of a small light circle. In the background, dark geometrical shapes travel following the rhythm of a In the Hall of the King Mountain version, made by Trent Reznor & Atticus Ross (2010).
+
+If the player moves his circle over the shadowy shapes, it unveils a new colour, creating different patterns while everything shift in all directions on the screen.
+
+#### Tech
+
+- Processing: 90%
+- Photoshop: 10%
+
