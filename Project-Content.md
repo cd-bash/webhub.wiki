@@ -149,3 +149,93 @@ The project was created in a team of six, and the tasks were divided into differ
 - [Codrin Tablan Negrei](http://www.miha-co.ca/)
 - Elizabeth Parent
 
+
+
+
+# Specter
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/specter-game-vignette-400x250.jpg)
+
+A puzzle game based on text commands, combining retro interfaces with 3D environments and shapes.
+
+### A Console-Based Puzzle Game
+
+My goal while developing Specter, was to merge different types of game mechanics and design together to shape something new and experimental. I achieved this effect by combining the old school SCUMM interface with 3D elements, while every player’s inputs pass via an in-game console.
+
+User needs to complete a series of levels to progress into a fictional software, inspired by the ’90s hacking and the beginning of the internet.
+
+#### Tech
+
+- Unity 3D (C#): 80%
+- Blender: 20%
+
+#### Links 
+
+- [Process Journal](https://github.com/charlesDouc/Specter/wiki)
+- [GitHub Project](https://github.com/charlesDouc/Specter)
+- [Unity](https://unity.com/)
+
+
+
+
+# TANK
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/tank-vignette-400x250.jpg)
+
+A collection of three different games. Each showcasing a lonely tank on its explorations of mysterious environments.
+
+### A collection of three unique iterations
+
+TANK assemble three different games, each based on the original TANKS! game made by Unity Technologies. It’s an exploration of mechanics and the discovery of new environment. The game is experimental and has the goal to dig the player’s curiosity. Prepare yourself as you step into unknown territory, revealing the ruins of a lost civilization.
+
+The game includes three chapters: Projection, Dialogue and Farewell. Each of them offers a unique gameplay while evolving around a common theme.
+
+#### Tech
+
+- Unity 3D (C#): 80%
+- Blender: 15%
+- Substance Painter: 5%
+
+#### About the Game
+
+- Release date: April 29, 2018
+- Platforms: Windows, Mac
+- Developer: Charles Doucet
+
+#### Links
+
+- [Process Journal](https://github.com/charlesDouc/CART-415/wiki)
+- [GitHub Project](https://github.com/charlesDouc/CART-415/)
+- [TANKS!](https://learn.unity.com/project/tanks-tutorial)
+- [Unity](https://unity3d.com/fr/)
+
+
+
+
+# Eradise
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/05/eradise-game-charledoucet-400x250.jpg)
+
+Exploration game of a simulated environment, suggesting the story of an ancient and fallen civilization.
+
+### A Fallen Civilization
+
+Eradise is not a game. It’s the creation of a simulated environment, showcasing the ruins of a fallen civilization. The player can explore a specific building with a hidden secret far below its basement. The goal of this project was to create a unique environment/world based on a fictive narrative, while not saying anything to the player.
+
+This is a work in progress research project, made as a team (a_team) of three creators.
+
+#### Tech
+
+- Unity 3D (C#): 55%
+- Blender: 25%
+- Substance Painter: 20%
+
+#### a_team
+
+- [Victor Ivanov](https://v-os.ca/home)
+- [Valerie Bourdon](https://www.valeriebourdon.com/)
+
+
+
+
+# 
