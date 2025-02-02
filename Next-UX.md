@@ -1,4 +1,4 @@
-##### Summary
+**Summary**
 UX initiative taken over Voxco’s software. A complete revamp of the user interfaces for a better experience.
 
 # Not just a visual revamp
