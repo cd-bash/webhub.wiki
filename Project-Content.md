@@ -5,7 +5,7 @@ Please note that each following project has its own web page on in the web hub (
 ###### In this section:
 
 - [Next Ux](#NextUx)
-- [Space Compass](#SpaceCompass)
+- [Space Compass](#Space-Compass)
 - [Next Ux](#NextUx)
 - [Next Ux](#NextUx)
 - [Next Ux](#NextUx)
