@@ -1,15 +1,24 @@
-Here are listed all current projects available from the project page. Their text content should be updated here whenever new adjustements are made. Also, new content is also added to this wiki page.
+This page lists all current projects. Their text should be updated here whenever changes are made. New content can also be added to this wiki page.
 
-Please note that each following project has its own web page on in the web hub (categorised under projects).
+Please note that each of these projects has its own web page, as well as a web hub (under the projects category).
 
-###### In this section:
+###### In this section (from newest to older):
 
-- [Next Ux](#NextUx)
+- [Next Ux](#Next-Ux)
 - [Space Compass](#Space-Compass)
-- [Next Ux](#NextUx)
-- [Next Ux](#NextUx)
-- [Next Ux](#NextUx)
-- [Next Ux](#NextUx)
+- [Voxco Proposal](#Voxco-Proposal)
+- [Space Program](#Space-Program)
+- [Interval](#Interval)
+- [Kiriko](#Kiriko)
+- [Specter](#Specter)
+- [TANK](#TANK)
+- [Eradise](#Eradise)
+- [You Are Two](#You-Are-Two)
+- [Typograzoo](#Typograzoo)
+- [Literal](#Literal)
+- [Swan Lake](#Swan-Lake)
+- [The Fall](#The-Fall)
+- [Switcher](#Switcher)
 
 
 
