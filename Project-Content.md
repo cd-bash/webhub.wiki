@@ -94,3 +94,58 @@ The project was created by a team of five (a_team), and the tasks were divided i
 - [Michaël Petitclerc](https://www.facebook.com/michael.petitclerc?__tn__=%2CdK-R-R&eid=ARDQS67yEms4q5yMJbyGODXG7gv-tVUK9aITD4etp2icFBgdT2q9xBCjBs0nf1LB0MkCyrVvYkPbQFTp&fref=mentions)
 - [Codrin Tablan Negrei](http://www.miha-co.ca/)
 
+
+
+
+# Interval 
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/specialWatch-1-400x250.jpg)
+
+Interval is an ongoing game development since summer 2018. I’m posting updates on this page.
+
+### What if you can feel time?
+
+Interval is one of my most ambitious and complex projects. The game is in development since summer 2018, but is still far from being completed. Any major updates on the project will be posted here.
+
+In Interval, the player has the ability to travel into another dimension. To seize the breach between the past and the future. To capture the present. Stopping time can give a lot of possibilities, although, cheating nature’s basic laws cannot go without consequences.
+
+#### The Lab
+
+The events of Interval mainly take place in a lab called Chronos Technologies. The lab’s owner invented a watch device that enables its bearer to switch between reality and the Interval.
+
+#### The Mechanics
+
+In the game, the player is able to enter the Interval, a dimension where motion and change don’t exist. The player can explore an environment in two different ways while cheating time when navigating in the Interval.
+
+#### Links
+
+- [Process Journal](https://github.com/charlesDouc/Independent-Study/wiki)
+
+
+
+
+# Kiriko
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/12/kiriko-1-400x250.jpg)
+
+A VR experience and installation where two players can observe and modify a simulation in real-time.
+
+### A VR Experience and Installation
+
+Kiriko is a user-based simulation and installation illustrating our relationship for the environment. The piece is primarily experienced through the use of a VR headset where the user passively observes the environment as it changes over time. The modifications occur through another participant who affects the VR environment using a tangible interface, meaning that they are not experiencing the VR simulation itself.
+
+The project was created in a team of six, and the tasks were divided into different clusters. The installation requires two players to work completely, but additional observers can also enjoy the piece by seeing the VR part projected on a wall.
+
+#### Tech
+
+- Unity 3D (C#): 95%
+- Illustrator: 5%
+
+#### a_team
+
+- [Ali Egseem](https://www.facebook.com/aliegseem?__tn__=%2CdK-R-R&eid=ARBbLwP4Loowc7HciyxCzxnPuXvAJvdxshZ6aLbmVkuSMutwvUgSF9-OuG41DqlnD-MHqWCn3jSlgb8n&fref=mentions)
+- [Valerie Bourdon](https://www.facebook.com/val.bee?__tn__=%2CdK-R-R&eid=ARA8n9UyBzQ-ahCT3pCGYn6oOQueDj_MPw8KLX8VfIe_jqpKjAOC6dDMYiS4Xl7duyVbgH8c-_DIbJAK&fref=mentions)
+- [Michaël Petitclerc](https://www.facebook.com/michael.petitclerc?__tn__=%2CdK-R-R&eid=ARDQS67yEms4q5yMJbyGODXG7gv-tVUK9aITD4etp2icFBgdT2q9xBCjBs0nf1LB0MkCyrVvYkPbQFTp&fref=mentions)
+- [Codrin Tablan Negrei](http://www.miha-co.ca/)
+- Elizabeth Parent
+
