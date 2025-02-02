@@ -1,3 +1,18 @@
+Here are listed all current projects available from the project page. Their text content should be updated here whenever new adjustements are made. Also, new content is also added to this wiki page.
+
+Please note that each following project has its own web page on in the web hub (categorised under projects).
+
+###### In this section:
+
+- [Next Ux](#NextUx)
+- [Space Compass](#SpaceCompass)
+- [Next Ux](#NextUx)
+- [Next Ux](#NextUx)
+- [Next Ux](#NextUx)
+- [Next Ux](#NextUx)
+
+
+
 # Next UX
 
 ![](https://charlesdoucet.com/wp-content/uploads/2020/03/next-ux-feature-400x250.jpg)
