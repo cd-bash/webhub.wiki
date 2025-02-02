@@ -21,8 +21,8 @@ I’ve put a lot of effort in the UI elements like the main menu and the in-game
 
 ### Links
 
-[Rough Prorotype](https://charlesdoucet.com/game-dev/space-compass-rough-prototype-game-production/)
-[Second Prototype](https://charlesdoucet.com/game-dev/space-compass-second-prototype-game-production/)
+- [Rough Prorotype](https://charlesdoucet.com/game-dev/space-compass-rough-prototype-game-production/)
+- [Second Prototype](https://charlesdoucet.com/game-dev/space-compass-second-prototype-game-production/)
 
 # Screenshot Gallery
 
