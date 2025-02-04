@@ -1,3 +1,3 @@
-Views are used as templates for a variety of webpages. When new content pages are being written, they are built after using one of the available views. This allows for all content pages of the same type to be consistent in their format and styles. It also makes refactoring of those views easy to manage for future modifications since they are all based on the same build functions.
+Views serve as blueprints for various web pages. When creating new content pages, they are constructed by utilizing one of the existing views. This ensures uniformity in the layout and styling of all pages of the same type. Moreover, it simplifies the maintenance and updating of these views, as they all share common building blocks.
 
-All views share the same building block functions to enable quick content creation without worrying about code repetition and isolated formatting.  
+All views use the same building blocks to facilitate quick content creation without having to worry about code repetition and isolated formatting.
