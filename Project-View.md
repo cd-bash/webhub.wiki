@@ -1,4 +1,4 @@
-[<- Back to all views](https://github.com/cd-bash/webhub/wiki/Views)
+[<- Back to views](https://github.com/cd-bash/webhub/wiki/Views)
 
 This template is used for all project presentations. It allows you to include multiple paragraphs and screenshots. If possible, projects should begin with a short looping video (with autoplay enabled) to add movement and capture attention from the first line rendered (right after the project’s title). 
 
