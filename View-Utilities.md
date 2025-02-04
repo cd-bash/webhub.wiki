@@ -65,7 +65,7 @@ export function renderView(view: HTMLElement) {
 
 ### Create a Visual Gallery
 
-This function creates a series of visual (one after the other vertically). It takes as arguments source `url` in the `string` format. Note that it accepts an array of `string` without  limitations, allowing multiple visuals to be rendered from the same function.
+This function creates a sequence of visuals (one after the other, vertically). It takes a source `url` in the `string` format. Note that it accepts an array of `string` without limitations, allowing multiple visuals to be rendered from the same function.
 
 ```ts
 export function createContentGallery(assetLinks: ReadonlyArray<string>) {
@@ -80,4 +80,26 @@ export function createContentGallery(assetLinks: ReadonlyArray<string>) {
 
     return gallery;
 }
+```
+
+### Create Video Showcase
+
+Create a video highlight reel within your content sequence, much like images in a gallery. However, there is a greater focus on the provided parameters. Unlike images, which only require a URL array, videos necessitate uniformity, with each link pointing to the same video. The array allows for displaying multiple video formats (in case one fails in a browser version). Currently, it’s recommended to maintain this sequential structure:
+
+1. Webm for faster, lightweight downloads
+2. Mp4 for a more universal and versatile usage
+
+```ts
+export function createVideoShowcase(assetLinks: ReadonlyArray<string>) {
+    const video = document.createElement("video");
+    video.className = "video-showcase";
+    video.autoplay = true;
+
+    assetLinks.forEach(link => {
+        const source = document.createElement("source");
+        source.src = link;
+        video.appendChild(source);
+    });
+
+    return video;
 ```
