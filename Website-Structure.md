@@ -1,4 +1,4 @@
-This section contains my development notes on creating my new website. I use TypeScript as the main framework, which powers the site and allows for flexible and efficient addition of new content.
+This page shows the website’s architecture, as well as how pages and components relate to each other. It displays this structure in TypeScript, before all files are compiled.
 
 ### Webhub UML
 
