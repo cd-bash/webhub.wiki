@@ -31,3 +31,32 @@ export function writeParagraph(text: string) {
     return paragraph;
 }
 ```
+
+## Render Utilities
+
+### Build View Base
+
+This method creates a fundamental structure, represented by a DOM element, that serves as the framework for any view page. To guarantee compliance with this requirement, it must be designed using a single-instance approach. Primarily, it creates a view div and its inner wrapper (both empty).
+
+```ts
+export function buildViewBase() {
+    const viewBox = document.createElement('div');
+    const viewWrapper = document.createElement('div');
+    viewBox.id = 'view-box';
+    viewWrapper.id = 'view-wrapper';
+
+    viewBox.appendChild(viewWrapper);
+    return viewBox;
+}
+```
+
+### Render a View
+
+Use this function every time a new view needs to be displayed. Although this function may seem superfluous, it performs an important task: clearing the previous view’s content before printing new stuff. This function is passed within the `clearWrapper()`, a private function living in the utilities.
+
+```ts
+export function renderView(view: HTMLElement) {
+    const viewWrapper = clearView();
+    viewWrapper.appendChild(view);
+}
+```
