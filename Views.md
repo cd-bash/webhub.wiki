@@ -7,4 +7,4 @@ All views use the same building blocks to facilitate quick content creation with
 * [Projects View](https://github.com/cd-bash/webhub/wiki/Project-View)
 * Home View
 * Hypotheses View
-* Utilities
+* [Utilities](https://github.com/cd-bash/webhub/wiki/View-Utilities)
