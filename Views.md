@@ -1,0 +1,1 @@
+Views are used as templates for a variety of webpages. When new content pages are being written, they are built after using one of the available views. This allows for all content pages of the same type to be consistent in their format and styles. It also makes refactoring of those views easy to manage for future modifications since they are all based on the same build functions.
