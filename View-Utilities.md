@@ -1,4 +1,4 @@
-[<- Back to viewws](https://github.com/cd-bash/webhub/wiki/Views
+[<- Back to viewws](https://github.com/cd-bash/webhub/wiki/Views)
 
 The building blocks of any page’s template are the view’s utilities. When rendering content from a view function, these utilities are loaded to assemble and organize the given content. This approach centralizes rendering content in a single location, making it more flexible to modify as needed. 
 
