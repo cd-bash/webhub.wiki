@@ -60,3 +60,24 @@ export function renderView(view: HTMLElement) {
     viewWrapper.appendChild(view);
 }
 ```
+
+## Visual Utilities
+
+### Create a Visual Gallery
+
+This function creates a series of visual (one after the other vertically). It takes as arguments source `url` in the `string` format. Note that it accepts an array of `string` without  limitations, allowing multiple visuals to be rendered from the same function.
+
+```ts
+export function createContentGallery(assetLinks: ReadonlyArray<string>) {
+    const gallery = document.createElement("div");
+    gallery.className = "gallery";
+
+    assetLinks.forEach(link => {
+        const screenshot = document.createElement("img");
+        screenshot.src = link;
+        gallery.appendChild(screenshot);
+    });
+
+    return gallery;
+}
+```
